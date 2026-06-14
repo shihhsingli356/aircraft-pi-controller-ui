@@ -1,0 +1,133 @@
+[
+  {
+    "Kp": 10.0,
+    "Ki": 0.5,
+    "rise_time": 0.012183,
+    "overshoot": 0.3333,
+    "settling_time": 0.019666,
+    "ess_step": -0.002466,
+    "ess_accel": 0.160533,
+    "all_met": false,
+    "failed_specs": [
+      "rise_time ≤ 0.01 s"
+    ]
+  },
+  {
+    "Kp": 15.0,
+    "Ki": 0.5,
+    "rise_time": 0.007644,
+    "overshoot": 5.4017,
+    "settling_time": 0.022613,
+    "ess_step": 0.001225,
+    "ess_accel": 0.160533,
+    "all_met": false,
+    "failed_specs": [
+      "overshoot ≤ 5%",
+      "settling_time ≤ 0.02 s"
+    ]
+  },
+  {
+    "Kp": 12.0,
+    "Ki": 0.5,
+    "rise_time": 0.009795,
+    "overshoot": 2.1149,
+    "settling_time": 0.022233,
+    "ess_step": -0.000309,
+    "ess_accel": 0.160533,
+    "all_met": false,
+    "failed_specs": [
+      "settling_time ≤ 0.02 s"
+    ]
+  },
+  {
+    "Kp": 14.0,
+    "Ki": 0.6,
+    "rise_time": 0.00819,
+    "overshoot": 4.3143,
+    "settling_time": 0.02325,
+    "ess_step": 0.001198,
+    "ess_accel": 0.133778,
+    "all_met": false,
+    "failed_specs": [
+      "settling_time ≤ 0.02 s"
+    ]
+  },
+  {
+    "Kp": 12.0,
+    "Ki": 0.45,
+    "rise_time": 0.009795,
+    "overshoot": 2.115,
+    "settling_time": 0.022233,
+    "ess_step": -0.000281,
+    "ess_accel": 0.17837,
+    "all_met": false,
+    "failed_specs": [
+      "settling_time ≤ 0.02 s"
+    ]
+  },
+  {
+    "Kp": 13.0,
+    "Ki": 0.5,
+    "rise_time": 0.008929,
+    "overshoot": 3.2077,
+    "settling_time": 0.023507,
+    "ess_step": 0.000725,
+    "ess_accel": 0.160533,
+    "all_met": false,
+    "failed_specs": [
+      "settling_time ≤ 0.02 s"
+    ]
+  },
+  {
+    "Kp": 16.0,
+    "Ki": 0.4013,
+    "rise_time": 0.00718,
+    "overshoot": 6.462,
+    "settling_time": 0.021859,
+    "ess_step": 0.000844,
+    "ess_accel": 0.200017,
+    "all_met": false,
+    "failed_specs": [
+      "ess_accel ≤ 0.2",
+      "overshoot ≤ 5%",
+      "settling_time ≤ 0.02 s"
+    ]
+  },
+  {
+    "Kp": 11.0,
+    "Ki": 0.5,
+    "rise_time": 0.010844,
+    "overshoot": 1.1109,
+    "settling_time": 0.01695,
+    "ess_step": -0.001598,
+    "ess_accel": 0.160533,
+    "all_met": false,
+    "failed_specs": [
+      "rise_time ≤ 0.01 s"
+    ]
+  },
+  {
+    "Kp": 11.5,
+    "Ki": 0.5,
+    "rise_time": 0.010251,
+    "overshoot": 1.5949,
+    "settling_time": 0.015901,
+    "ess_step": -0.000952,
+    "ess_accel": 0.160533,
+    "all_met": false,
+    "failed_specs": [
+      "rise_time ≤ 0.01 s"
+    ]
+  },
+  {
+    "Kp": 11.8,
+    "Ki": 0.5,
+    "rise_time": 0.00998,
+    "overshoot": 1.9036,
+    "settling_time": 0.015312,
+    "ess_step": -0.000561,
+    "ess_accel": 0.160533,
+    "all_met": true,
+    "failed_specs": []
+  }
+]
